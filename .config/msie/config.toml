@@ -18,25 +18,27 @@ yarn = "latest"
 pnpm = "latest"
 "npm:rimraf" = "latest"
 "npm:taze" = "latest"
-"npm:oxfmt" = "latest"
 "npm:prettier" = "latest"
+"npm:eslint" = "latest"
+"npm:oxfmt" = "latest"
+"npm:oxlint" = "latest"
 "npm:serve" = "latest"
 "npm:wedecode" = "latest"
+"npm:typescript" = "latest"
+"npm:tsx" = "latest"
+
 codex = "latest"
 claude-code = { version = "latest", bin = "claude", checksum_expr = '"sha256:" + fromJSON(body).platforms[(os == "macos" ? "darwin" : (os == "windows" ? "win32" : "linux")) + "-" + arch].checksum', checksum_url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/{{ version }}/manifest.json", platforms = { windows-x64 = { bin = "claude.exe", url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/{{ version }}/win32-x64/claude.exe" } }, url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/{{ version }}/windows-x64/claude", version_list_url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/latest" }
 
-
 python = "3.13.13"
 uv = "latest"
+ruff = "latest"
+ty = "latest"
 
-rust = { version = "latest", mr_boxington = true }
-cargo-binstall = "latest"
-mr-boxington = "latest"
+rust = { version = "latest" }
 ripgrep = "latest"
 
-
 go = "latest"
-"go:github.com/babarot/gomi" = "latest"
 lefthook = "latest"
 
 java = "17"
