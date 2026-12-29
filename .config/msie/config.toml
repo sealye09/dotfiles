@@ -26,6 +26,10 @@ pnpm = "latest"
 "npm:wedecode" = "latest"
 "npm:typescript" = "latest"
 "npm:tsx" = "latest"
+"npm:tsc" = "latest"
+"npm:typescript-language-server" = "latest"
+"npm:@vue/language-server" = "latest"
+"npm:@vue/typescript-plugin" = "latest"
 
 codex = "latest"
 claude-code = { version = "latest", bin = "claude", checksum_expr = '"sha256:" + fromJSON(body).platforms[(os == "macos" ? "darwin" : (os == "windows" ? "win32" : "linux")) + "-" + arch].checksum', checksum_url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/{{ version }}/manifest.json", platforms = { windows-x64 = { bin = "claude.exe", url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/{{ version }}/win32-x64/claude.exe" } }, url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/{{ version }}/windows-x64/claude", version_list_url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/latest" }
@@ -40,5 +44,7 @@ ripgrep = "latest"
 
 go = "latest"
 lefthook = "latest"
+"go:github.com/babarot/gomi" = "latest"
 
 java = "17"
+"go:golang.org/x/tools/gopls" = "latest"
